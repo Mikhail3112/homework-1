@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#addBook {
+    background-color: green;
+    color: white;
+}
+
+#searchBook {
+    background-color: blue;
+    color: white;
+}
+
+li {
+    margin: 5px 0;
+}
+
+.highlight {
+    background-color: yellow;
+}
